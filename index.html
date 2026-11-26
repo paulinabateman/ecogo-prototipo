@@ -2416,14 +2416,14 @@ const T0=Date.now()-60*DAY;
 const inDays=n=>Date.now()+n*DAY;
 S.benefits=[
  {id:'b1',title:'Café americano + medialuna',comercioId:'c1',type:'beneficio',cost:2250,stock:40,until:inDays(120),cond:'Válido de lunes a viernes.',paused:false,icon:'fa-mug-hot',tone:'amber'},
- {id:'b2',title:'$3.000 de descuento en frutas y verduras',comercioId:'c2',type:'descuento',cost:2000,stock:25,until:inDays(90),cond:'Compra mínima $8.000.',paused:false,icon:'fa-basket-shopping',tone:'emerald'},
- {id:'b3',title:'Mantención básica de bicicleta',comercioId:'c3',type:'experiencia',cost:5500,stock:10,until:inDays(100),cond:'Ajuste de frenos y lubricación.',paused:false,icon:'fa-bicycle',tone:'sky'},
- {id:'b4',title:'1 kg de pan artesanal integral',comercioId:'c4',type:'beneficio',cost:1800,stock:30,until:inDays(60),cond:'Canje directo en mesón.',paused:false,icon:'fa-bread-slice',tone:'purple'},
- {id:'b5',title:'Giftcard $5.000',comercioId:'c5',type:'giftcard',cost:9000,stock:15,until:inDays(150),cond:'Un solo uso, sin devolución de saldo.',paused:false,icon:'fa-gift',tone:'rose'},
- {id:'b6',title:'10% de descuento en tu compra',comercioId:'c6',type:'descuento',cost:2250,stock:50,until:inDays(110),cond:'Tope de descuento $10.000.',paused:false,icon:'fa-percent',tone:'orange'},
- {id:'b7',title:'Taller de compostaje para el hogar',comercioId:'c7',type:'experiencia',cost:3000,stock:12,until:inDays(45),cond:'Cupos limitados, sábado por la mañana.',paused:false,icon:'fa-seedling',tone:'emerald'},
- {id:'b8',title:'Giftcard $10.000',comercioId:'c8',type:'giftcard',cost:18000,stock:8,until:inDays(150),cond:'Un solo uso, sin devolución de saldo.',paused:false,icon:'fa-book-open',tone:'sky'},
- {id:'b9',title:'Entrada 2x1 al cine',comercioId:'c9',type:'experiencia',cost:3500,stock:0,until:inDays(30),cond:'Función de lunes a jueves.',paused:false,icon:'fa-film',tone:'purple'}];
+ {id:'b2',title:'$3.000 de descuento en frutas y verduras',comercioId:'c2',type:'descuento',cost:3000,stock:25,until:inDays(90),cond:'Compra mínima $8.000.',paused:false,icon:'fa-basket-shopping',tone:'emerald'},
+ {id:'b3',title:'Mantención básica de bicicleta',comercioId:'c3',type:'experiencia',cost:8000,stock:10,until:inDays(100),cond:'Ajuste de frenos y lubricación.',paused:false,icon:'fa-bicycle',tone:'sky'},
+ {id:'b4',title:'1 kg de pan artesanal integral',comercioId:'c4',type:'beneficio',cost:3500,stock:30,until:inDays(60),cond:'Canje directo en mesón.',paused:false,icon:'fa-bread-slice',tone:'purple'},
+ {id:'b5',title:'Giftcard $5.000',comercioId:'c5',type:'giftcard',cost:5000,stock:15,until:inDays(150),cond:'Un solo uso, sin devolución de saldo.',paused:false,icon:'fa-gift',tone:'rose'},
+ {id:'b6',title:'$2.500 de descuento en tu compra',comercioId:'c6',type:'descuento',cost:2500,stock:50,until:inDays(110),cond:'Compra mínima $15.000.',paused:false,icon:'fa-percent',tone:'orange'},
+ {id:'b7',title:'Taller de compostaje para el hogar',comercioId:'c7',type:'experiencia',cost:10000,stock:12,until:inDays(45),cond:'Cupos limitados, sábado por la mañana.',paused:false,icon:'fa-seedling',tone:'emerald'},
+ {id:'b8',title:'Giftcard $10.000',comercioId:'c8',type:'giftcard',cost:10000,stock:8,until:inDays(150),cond:'Un solo uso, sin devolución de saldo.',paused:false,icon:'fa-book-open',tone:'sky'},
+ {id:'b9',title:'Entrada 2x1 al cine',comercioId:'c9',type:'experiencia',cost:5500,stock:0,until:inDays(30),cond:'Función de lunes a jueves.',paused:false,icon:'fa-film',tone:'purple'}];
 const TONES={amber:'bg-amber-100 text-amber-800',emerald:'bg-emerald-100 text-emerald-800',sky:'bg-sky-100 text-sky-800',purple:'bg-purple-100 text-purple-800',rose:'bg-rose-100 text-rose-800',orange:'bg-orange-100 text-orange-800'};
 
 /* ---- usuarios, cuentas y bitácora ---- */
@@ -2646,8 +2646,8 @@ function matIcon(id,cls='text-base'){
  /* códigos de demostración para el portal del comercio */
  S.codes.push({code:'CP-4K7M2T',benefitId:'b1',comercioId:'c1',userId:'a3',issuedAt:now-3*DAY,expiresAt:now+27*DAY,status:'activo',cost:2250});
  S.codes.push({code:'CP-7Q3X8N',benefitId:'b1',comercioId:'c1',userId:'a9',issuedAt:now-35*DAY,expiresAt:now-5*DAY,status:'activo',cost:2250});
- S.codes.push({code:'CP-5T6W2B',benefitId:'b2',comercioId:'c2',userId:'a5',issuedAt:now-2*DAY,expiresAt:now+28*DAY,status:'activo',cost:2000});
- S.codes.push({code:'CP-2M8B5Q',benefitId:'b4',comercioId:'c4',userId:'a8',issuedAt:now-4*DAY,expiresAt:now+26*DAY,status:'usado',usedAt:Math.max(now-HOUR,startOfDay()+MIN),cost:1800});
+ S.codes.push({code:'CP-5T6W2B',benefitId:'b2',comercioId:'c2',userId:'a5',issuedAt:now-2*DAY,expiresAt:now+28*DAY,status:'activo',cost:3000});
+ S.codes.push({code:'CP-2M8B5Q',benefitId:'b4',comercioId:'c4',userId:'a8',issuedAt:now-4*DAY,expiresAt:now+26*DAY,status:'usado',usedAt:Math.max(now-HOUR,startOfDay()+MIN),cost:3500});
  S.users.u2.ledger.sort((a,b)=>a.ts-b.ts);
 })();
 
@@ -2691,7 +2691,7 @@ function rLanding(){
   <div class="bg-emerald-950 rounded-3xl p-6 sm:p-8 text-white shadow-xl border-2 border-emerald-800">
    <div class="flex items-center justify-between mb-6"><div><span class="text-xs uppercase tracking-wider text-emerald-400 font-bold">Cómo funciona</span><h2 class="font-display text-2xl font-bold mt-1">4 pasos simples</h2></div><span class="w-12 h-12 rounded-2xl bg-emerald-800 text-emerald-300 flex items-center justify-center text-xl"><i class="fa-solid fa-arrows-spin"></i></span></div>
    <div class="space-y-3.5">
-    ${[['Separa tus materiales','Aluminio, botellas PET, cartón, papel, Tetra Pak o vidrio limpio.'],['Muestra tu código','El operador del punto limpio escanea tu QR o digita tu código de 8 caracteres.'],['Pesaje verificado en balanza','El operador registra los gramos y el sistema calcula los puntos según la tasa vigente.'],['Canjea en el comercio local','Obtén un código de canje y úsalo en cafeterías, ferias, talleres y librerías adheridas.']].map((s,i)=>`<div class="flex items-start gap-4 p-4 rounded-2xl ${i===3?'bg-emerald-800 border border-emerald-500':'bg-emerald-900 border border-emerald-800'}"><div class="w-8 h-8 rounded-full ${i===3?'bg-emerald-400':'bg-emerald-500'} text-emerald-950 font-extrabold flex items-center justify-center shrink-0">${i+1}</div><div><h3 class="font-display font-bold ${i===3?'text-emerald-300':'text-white'} text-base">${s[0]}</h3><p class="text-sm text-emerald-100 mt-0.5">${s[1]}</p></div></div>`).join('')}
+    ${[['Separa tus materiales','Aluminio, botellas PET, cartón, papel, Tetra Pak o vidrio limpio.'],['Muestra tu código','El operador del punto limpio escanea tu QR o digita tu código de 8 caracteres.'],['Pesaje verificado en balanza','El operador registra los gramos y el sistema calcula los puntos según la tasa vigente.'],['Canjea en el comercio local','Obtén un código de canje y úsalo en cafeterías, ferias, talleres y librerías adheridas. Referencia simple: 1 punto ≈ $1 en beneficios.']].map((s,i)=>`<div class="flex items-start gap-4 p-4 rounded-2xl ${i===3?'bg-emerald-800 border border-emerald-500':'bg-emerald-900 border border-emerald-800'}"><div class="w-8 h-8 rounded-full ${i===3?'bg-emerald-400':'bg-emerald-500'} text-emerald-950 font-extrabold flex items-center justify-center shrink-0">${i+1}</div><div><h3 class="font-display font-bold ${i===3?'text-emerald-300':'text-white'} text-base">${s[0]}</h3><p class="text-sm text-emerald-100 mt-0.5">${s[1]}</p></div></div>`).join('')}
    </div>
   </div>
  </div></section>
@@ -2723,7 +2723,7 @@ function updateSim(){
  const out=$('sim-out');
  if(!g||g<100){out.innerHTML=`<div class="p-4 rounded-2xl bg-rose-50 border-2 border-rose-300 text-rose-900 text-sm font-semibold flex items-center gap-2"><i class="fa-solid fa-circle-exclamation"></i> El peso mínimo por material es 100 g (RB-4).</div>`;return}
  const p=calcPts(g,rateNow(m).rate);
- out.innerHTML=`<div class="p-5 rounded-2xl bg-emerald-100 border-2 border-emerald-600 flex items-center justify-between"><div><span class="text-xs font-bold uppercase tracking-wider text-emerald-900">Puntos a recibir</span><div class="font-display text-4xl font-extrabold text-emerald-800 mt-1">${fmt(p)} pts</div></div><div class="w-14 h-14 rounded-2xl coin flex items-center justify-center text-2xl shadow"><i class="fa-solid fa-coins"></i></div></div>`;
+ out.innerHTML=`<div class="p-5 rounded-2xl bg-emerald-100 border-2 border-emerald-600 flex items-center justify-between"><div><span class="text-xs font-bold uppercase tracking-wider text-emerald-900">Puntos a recibir</span><div class="font-display text-4xl font-extrabold text-emerald-800 mt-1">${fmt(p)} pts</div><div class="text-xs text-emerald-900 mt-1">≈ $${fmt(p)} en beneficios</div></div><div class="w-14 h-14 rounded-2xl coin flex items-center justify-center text-2xl shadow"><i class="fa-solid fa-coins"></i></div></div>`;
 }
 
 /* ---------- Login / Registro (HU-1.1) ---------- */
@@ -2919,13 +2919,14 @@ function vSelPoint(id){UI.vecino.selPoint=UI.vecino.selPoint===id?null:id;drawMa
 /* ---- beneficios (HU-5.1 / HU-5.2) ---- */
 function rVBenef(u,bal){
  const V=UI.vecino;
- const ok=S.benefits.filter(b=>benefitState(b)==='publicado'&&(V.fTipo==='todos'||b.type===V.fTipo)&&(V.fCosto==='todos'||(V.fCosto==='bajo'&&b.cost<=2500)||(V.fCosto==='medio'&&b.cost>2500&&b.cost<=6000)||(V.fCosto==='alto'&&b.cost>6000)));
+ const ok=S.benefits.filter(b=>benefitState(b)==='publicado'&&(V.fTipo==='todos'||b.type===V.fTipo)&&(V.fCosto==='todos'||(V.fCosto==='bajo'&&b.cost<=3000)||(V.fCosto==='medio'&&b.cost>3000&&b.cost<=6000)||(V.fCosto==='alto'&&b.cost>6000)));
  const chip=(on,fn,lbl)=>`<button type="button" onclick="${fn}" class="shrink-0 px-3 py-1.5 rounded-full text-xs font-bold border ${on?'bg-emerald-800 text-white border-emerald-800':'bg-white text-slate-700 border-slate-300'}">${lbl}</button>`;
  const mine=S.codes.filter(c=>c.userId===u.id&&!c.code.startsWith('CP-S')).sort((a,b)=>b.issuedAt-a.issuedAt);
  return `<div class="p-4 space-y-3">
   <div class="rounded-2xl bg-emerald-950 text-white px-4 py-3 flex items-center justify-between"><span class="text-xs font-bold text-emerald-300 uppercase tracking-wider">Tu saldo</span><span class="font-display font-extrabold text-xl">${fmt(bal)} <span class="text-amber-300 text-sm">pts</span></span></div>
+  <p class="text-[11px] text-slate-500 -mt-1">Referencia: 1 punto ≈ $1 del valor del beneficio. Los puntos no se cambian por dinero en efectivo.</p>
   <div class="flex gap-1.5 overflow-x-auto pb-1 -mx-1 px-1">${[['todos','Todos'],['giftcard','Giftcard'],['descuento','Descuento'],['beneficio','Beneficio'],['experiencia','Experiencia']].map(t=>chip(V.fTipo===t[0],`vFiltro('fTipo','${t[0]}')`,t[1])).join('')}</div>
-  <div class="flex gap-1.5 overflow-x-auto pb-1 -mx-1 px-1">${[['todos','Cualquier costo'],['bajo','Hasta 2.500 pts'],['medio','2.500 a 6.000'],['alto','Más de 6.000']].map(t=>chip(V.fCosto===t[0],`vFiltro('fCosto','${t[0]}')`,t[1])).join('')}</div>
+  <div class="flex gap-1.5 overflow-x-auto pb-1 -mx-1 px-1">${[['todos','Cualquier costo'],['bajo','Hasta 3.000 pts'],['medio','3.000 a 6.000'],['alto','Más de 6.000']].map(t=>chip(V.fCosto===t[0],`vFiltro('fCosto','${t[0]}')`,t[1])).join('')}</div>
   ${V.offline?`<div class="p-3 rounded-xl bg-amber-50 border border-amber-300 text-xs text-amber-900">Sin conexión: puedes ver el catálogo, pero canjear requiere internet.</div>`:''}
   ${ok.length?ok.map(b=>{const c=comercio(b.comercioId),falta=b.cost-bal;return `<div class="bg-white rounded-2xl p-4 border border-slate-200">
    <div class="flex items-center justify-between mb-2.5"><span class="w-10 h-10 rounded-xl ${TONES[b.tone]} flex items-center justify-center text-lg"><i class="fa-solid ${b.icon}"></i></span><span class="pts-chip font-display font-extrabold rounded-full px-3 py-1 text-sm">${fmt(b.cost)} pts</span></div>
